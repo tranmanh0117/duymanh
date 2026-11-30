@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,Nhôm lỏng lẫn xỉ,T1,nặng,khử xỉ lại
+L-02,Rỗ khí,T2,nặng,nấu lại
+L-03,"Thiếu hụt, điền không đầy",T2,nặng,nấu lại
+L-04,Sót ba via,T3,nhẹ,mài sửa
+L-05,Sai kích thước gia công,T4,nặng,hủy
+L-06,Mặt lắp ghép xước,T4,nhẹ,gia công lại
+L-07,Rò khí,T5,nặng,nấu lại

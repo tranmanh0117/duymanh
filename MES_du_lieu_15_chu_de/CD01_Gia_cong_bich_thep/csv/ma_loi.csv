@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,Phôi cắt sai kích thước,T1,nhẹ,cắt lại hoặc hủy
+L-02,Sai đường kính lỗ,T2,nặng,hủy
+L-03,Bề mặt tiện xước,T2,nhẹ,làm lại
+L-04,Lệch tâm vòng lỗ bu lông,T3,nặng,hủy
+L-05,Lớp mạ mỏng,T4,nhẹ,mạ lại
+L-06,"Lớp mạ chảy giọt, sần",T4,nhẹ,"mài sửa, mạ lại"
+L-07,Móp méo khi đóng gói,T5,nhẹ,"nắn, đóng gói lại"

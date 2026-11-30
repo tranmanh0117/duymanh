@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,"Phôi nứt, mắt chết",T1,nặng,loại phôi
+L-02,"Bào lẹm, xơ bề mặt",T2,nhẹ,bào lại
+L-03,Sai kích thước định hình,T2,nặng,hủy chi tiết
+L-04,"Mộng lỏng, lệch",T3,nhẹ,làm lại mộng
+L-05,"Sơn chảy, bọt khí",T4,nhẹ,"chà nhám, sơn lại"
+L-06,"Sơn chưa khô, dính",T4,nhẹ,sấy lại
+L-07,"Lắp lệch, thiếu phụ kiện",T5,nhẹ,lắp lại

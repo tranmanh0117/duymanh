@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Sai lệch chồng màu,0,0,0.1,mm,"Kính lúp, thước chồng màu",mỗi bản
+SP-001,T2,Mật độ mực màu đen,1.6,-0.1,0.1,D,Máy đo mật độ,1/500 tờ
+SP-001,T3,Sai thứ tự tay sách,0,0,0,lỗi,Kiểm vạch lưng,1/100 cuốn
+SP-001,T4,Sai lệch kích thước xén,0,-1,1,mm,Thước,1/100 cuốn
+SP-001,T5,"Lệch lề, trang trắng",0,0,0,lỗi,Lật kiểm,1/50 cuốn

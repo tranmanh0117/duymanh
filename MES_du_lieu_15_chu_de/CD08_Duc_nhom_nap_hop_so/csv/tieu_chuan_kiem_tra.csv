@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Nhiệt độ nhôm lỏng,680,-10,10,°C,Nhiệt kế nhúng,mỗi mẻ
+SP-001,T2,Rỗ khí trên phim X-quang,0,0,0,lỗi,X-quang,1/50 chiếc
+SP-001,T3,Ba via còn sót,0,0,0.3,mm,"Quan sát, thước",1/20 chiếc
+SP-001,T4,Độ phẳng mặt lắp ghép,0,0,0.05,mm,Đồng hồ so,1/10 chiếc
+SP-001,T5,"Độ rò khí ở 0,1 MPa",0,0,2,cm³/phút,Máy thử rò khí,100%

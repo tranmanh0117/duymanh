@@ -1,0 +1,4 @@
+ma_san_pham,ten_san_pham,ma_ban_ve,don_vi_tinh,khoi_luong_kg,trang_thai,nguon_tham_khao
+SP-001,Bo điều khiển quạt FC-01,PCB-FC01,bo,0.05,đang dùng,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-002,Bo đèn LED driver LD-02,PCB-LD02,bo,0.04,đang dùng,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"
+SP-003,Bo cảm biến IoT SN-03,PCB-SN03,bo,0.03,đang dùng,"Giả định – nhóm kiểm chứng, thay bằng số liệu có nguồn"

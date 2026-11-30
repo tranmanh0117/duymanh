@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,"Thiếu, thừa kem hàn",T1,nhẹ,"rửa bo, in lại"
+L-02,Linh kiện lệch vị trí,T2,nhẹ,sửa tay
+L-03,Thiếu linh kiện,T2,nặng,gắn bổ sung
+L-04,"Cầu hàn, mối hàn lạnh",T3,nặng,sửa tay rồi kiểm lại
+L-05,AOI báo lỗi phân cực,T4,nặng,sửa tay rồi kiểm lại
+L-06,AOI báo lỗi bia mộ (tombstone),T4,nhẹ,sửa tay
+L-07,Không đạt thử chức năng,T5,nặng,"phân tích, sửa"

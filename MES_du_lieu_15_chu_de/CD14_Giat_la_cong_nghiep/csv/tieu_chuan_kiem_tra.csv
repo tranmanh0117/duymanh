@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Khối lượng nhận so với phiếu,0,-2,2,%,Cân sàn,100%
+SP-001,T2,Nhiệt độ giặt đồ trắng,70,-5,5,°C,Nhiệt kế máy,mỗi mẻ
+SP-001,T3,Độ ẩm còn lại sau sấy,5,-3,3,%,Máy đo ẩm vải,1/5 mẻ
+SP-001,T4,"Đồ còn vết bẩn, nhăn",0,0,0,lỗi,Soi đèn,1/20 kg
+SP-001,T5,Sai số lượng giao trả,0,0,0,chiếc,Đếm,100%

@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,"Hạt ẩm, chưa sấy đủ",T1,nặng,sấy lại
+L-02,Thiếu nhựa,T2,nặng,nghiền tái chế
+L-03,"Bavia, ba via mép",T2,nhẹ,cắt sửa
+L-04,Cắt đuôi keo sâu,T3,nhẹ,hạ loại
+L-05,"Vết cháy, sọc màu",T4,nặng,nghiền tái chế
+L-06,Cong vênh,T4,nhẹ,hạ loại
+L-07,"Sai số lượng, rách màng",T5,nhẹ,đóng lại

@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Thời gian chờ tiếp nhận,0,0,15,phút,Hệ thống xếp hàng,100%
+SP-001,T2,Đủ hạng mục chẩn đoán,0,0,0,lỗi,Phiếu kiểm,100%
+SP-001,T3,Lực siết bu lông bánh,108,-5,5,N·m,Cờ lê lực,100%
+SP-001,T4,Độ sạch nội thất,0,0,0,lỗi,Quan sát,100%
+SP-001,T5,Giao xe đúng hẹn,0,0,0,phút trễ,Đồng hồ,100%

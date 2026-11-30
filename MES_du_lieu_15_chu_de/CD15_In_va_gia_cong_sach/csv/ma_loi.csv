@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,"Bản kẽm lỗi, sai nội dung",T1,nặng,ghi bản lại
+L-02,Lệch chồng màu,T2,nhẹ,"chỉnh máy, in lại"
+L-03,"Lem mực, bẩn tờ",T2,nhẹ,loại tờ
+L-04,"Gấp sai, lộn tay sách",T3,nặng,gấp lại
+L-05,"Bung gáy, keo không bám",T4,nặng,đóng lại
+L-06,Xén lệch,T4,nhẹ,hạ loại
+L-07,"Trang trắng, thiếu trang",T5,nặng,đóng lại

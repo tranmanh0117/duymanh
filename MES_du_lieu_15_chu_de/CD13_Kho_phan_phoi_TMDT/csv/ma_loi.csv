@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,"Nhận thiếu, thừa hàng",T1,nhẹ,lập biên bản
+L-02,Cất sai vị trí,T2,nhẹ,chuyển lại
+L-03,Hàng hư hỏng khi cất,T2,nặng,lập biên bản
+L-04,"Lấy sai SKU, sai số lượng",T3,nặng,lấy lại
+L-05,Đóng gói không đủ chống sốc,T4,nhẹ,đóng lại
+L-06,Dán sai vận đơn,T4,nặng,dán lại
+L-07,Xuất trễ giờ cắt đơn,T5,nhẹ,chuyển chuyến sau

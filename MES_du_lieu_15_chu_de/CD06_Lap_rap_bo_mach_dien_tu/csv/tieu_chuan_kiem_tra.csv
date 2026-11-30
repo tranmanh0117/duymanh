@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Chiều dày lớp kem hàn,120,-20,20,µm,Máy SPI,1/10 bo
+SP-001,T2,Độ lệch vị trí linh kiện,0,-0.05,0.05,mm,Kính hiển vi,1/20 bo
+SP-001,T3,Nhiệt độ đỉnh hàn,245,-5,5,°C,Profile nhiệt,mỗi ca
+SP-001,T4,Lỗi AOI,0,0,0,lỗi,Máy AOI,100%
+SP-001,T5,Thử chức năng đạt,0,0,0,lỗi,Bàn FCT,100%

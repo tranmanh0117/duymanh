@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,Phân loại nhầm khách sạn,T1,nặng,đối chiếu tem
+L-02,Còn vết bẩn,T2,nhẹ,giặt lại
+L-03,Loang màu,T2,nặng,bồi thường
+L-04,"Sấy chưa khô, có mùi",T3,nhẹ,sấy lại
+L-05,"Cháy, ố khi là",T4,nặng,bồi thường
+L-06,Gấp sai quy cách,T4,nhẹ,gấp lại
+L-07,"Giao thiếu, nhầm số lượng",T5,nặng,giao bổ sung

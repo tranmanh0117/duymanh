@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Độ ẩm hạt sau sấy,0.02,0,0.03,%,Máy đo ẩm,mỗi mẻ
+SP-001,T2,Khối lượng khay 3 ngăn,45,-1.5,1.5,g,Cân điện tử,1/200 khay
+SP-001,T3,Chiều dài đuôi keo còn lại,0,0,0.5,mm,Thước,1/200 khay
+SP-001,T4,"Khuyết tật ngoại quan (vết cháy, thiếu nhựa)",0,0,0,lỗi,Soi đèn,1/50 khay
+SP-001,T5,Số khay/thùng,200,0,0,chiếc,Cân đếm,mỗi thùng

@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Sai lệch số lượng nhận,0,0,0,đơn vị,"Đếm, quét mã",100%
+SP-001,T2,Cất sai vị trí kệ,0,0,0,lỗi,Kiểm kê chu kỳ,1/100 lần cất
+SP-001,T3,Lấy sai SKU,0,0,0,lỗi,Quét mã khi đóng gói,100%
+SP-001,T4,Khối lượng gói hàng đơn nhỏ,1.2,-0.2,0.3,kg,Cân điện tử,100%
+SP-001,T5,Giao trước giờ cắt đơn của hãng vận chuyển,0,0,0,phút trễ,Hệ thống,100%

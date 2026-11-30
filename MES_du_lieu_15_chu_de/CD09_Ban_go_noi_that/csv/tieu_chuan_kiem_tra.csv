@@ -1,0 +1,6 @@
+ma_san_pham,ma_tram,dac_tinh,gia_tri_danh_nghia,dung_sai_duoi,dung_sai_tren,don_vi,phuong_phap,tan_suat
+SP-001,T1,Độ ẩm gỗ,10,-2,2,%,Máy đo độ ẩm gỗ,mỗi lô
+SP-001,T2,Độ phẳng mặt bào,0,0,0.3,mm,"Thước thẳng, căn lá",1/10 chiếc
+SP-001,T3,Độ khít mộng,0,0,0.2,mm,Căn lá,1/10 chiếc
+SP-001,T4,Độ bóng màng sơn,60,-5,5,GU,Máy đo độ bóng,1/10 chiếc
+SP-001,T5,"Độ chắc mối lắp, đủ phụ kiện",0,0,0,lỗi,"Thử tải tay, danh mục",100%

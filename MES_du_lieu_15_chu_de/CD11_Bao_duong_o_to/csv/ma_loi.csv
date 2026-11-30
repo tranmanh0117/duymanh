@@ -1,0 +1,8 @@
+ma_loi,ten_loi,ma_tram_phat_sinh,muc_do,huong_xu_ly
+L-01,Ghi sai yêu cầu khách,T1,nhẹ,xác nhận lại
+L-02,Chẩn đoán sót lỗi,T2,nặng,chẩn đoán lại
+L-03,Sai mã lỗi OBD,T2,nhẹ,đọc lại
+L-04,Phải quay lại sửa (làm lại),T3,nặng,sửa lại miễn phí
+L-05,Rửa chưa sạch,T4,nhẹ,rửa lại
+L-06,Trầy xước khi rửa,T4,nặng,"đánh bóng, bồi thường"
+L-07,Giao xe trễ hẹn,T5,nhẹ,"xin lỗi, giảm giá"
